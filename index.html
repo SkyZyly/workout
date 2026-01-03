@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Slim Workout</title>
+    <style>
+        :root {
+            --primary: #ff6b6b;
+            --secondary: #4ecdc4;
+            --bg: #f8f9fa;
+            --text: #2d3436;
+        }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background-color: var(--bg); color: var(--text); margin: 0; padding: 15px; }
+        .header { text-align: center; padding: 20px 0; }
+        .header h1 { margin: 0; font-size: 24px; color: var(--primary); }
+        .header p { margin: 5px 0; font-size: 14px; opacity: 0.8; }
+
+        .main-links { background: white; padding: 15px; border-radius: 15px; margin-bottom: 20px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        .main-links h3 { margin-top: 0; font-size: 16px; border-left: 4px solid var(--primary); padding-left: 10px; }
+        
+        .day-card { background: white; border-radius: 15px; padding: 15px; margin-bottom: 15px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); display: flex; flex-direction: column; position: relative; }
+        .day-card.rest { background: #eee; opacity: 0.7; }
+        
+        .day-title { font-weight: bold; font-size: 18px; margin-bottom: 10px; color: var(--primary); display: flex; justify-content: space-between; }
+        .day-desc { font-size: 14px; margin-bottom: 15px; line-height: 1.4; }
+        
+        .btn-group { display: flex; gap: 10px; flex-wrap: wrap; }
+        .btn { flex: 1; min-width: 120px; padding: 12px; text-align: center; text-decoration: none; border-radius: 10px; font-weight: bold; font-size: 14px; transition: 0.2s; }
+        .btn-main { background-color: var(--primary); color: white; }
+        .btn-sub { background-color: var(--secondary); color: white; }
+        .btn:active { transform: scale(0.95); }
+
+        .checkbox-label { display: flex; align-items: center; gap: 10px; font-size: 14px; color: #666; margin-top: 10px; padding-top: 10px; border-top: 1px dashed #eee; }
+        input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--secondary); }
+
+        .footer-note { font-size: 12px; text-align: center; color: #999; margin-top: 30px; padding-bottom: 20px; }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <h1>ตารางแขนเรียว-น่องเล็ก</h1>
+    <p>สไตล์ Yuuka Sagawa x เดินเร็ว 1 ชม.</p>
+</div>
+
+<div class="main-links">
+    <h3>ทำทุกวัน (17.30 - 17.50 น.)</h3>
+    <div class="btn-group">
+        <a href="http://www.youtube.com/watch?v=om_9y6ROrtU" class="btn btn-main">1. วอร์มอัพ</a>
+        <a href="https://www.youtube.com/watch?v=PUY2s5QWZG4" class="btn btn-main">2. หลังแขน (หลัก)</a>
+        <a href="http://www.youtube.com/watch?v=r5QG2Lq1oUo" class="btn btn-main">3. คูลดาวน์</a>
+    </div>
+</div>
+
+<div id="schedule">
+    <div class="day-card">
+        <div class="day-title">วันจันทร์ <span>🔥</span></div>
+        <div class="day-desc">เน้นแขนและไหล่: ช่วยให้ไหล่ดูไม่หนาและแขนดูเรียวขึ้น</div>
+        <div class="btn-group">
+            <a href="https://www.youtube.com/watch?v=GiWgXe7ju9E" class="btn btn-sub">คลิปเสริม: ไหล่/คอ</a>
+        </div>
+        <label class="checkbox-label"><input type="checkbox"> วันนี้เดินครบ 1 ชม. แล้ว</label>
+    </div>
+
+    <div class="day-card">
+        <div class="day-title">วันอังคาร <span>🔥</span></div>
+        <div class="day-desc">ลดไขมันหลัง: ช่วยกำจัดเนื้อปริข้างรักแร้</div>
+        <div class="btn-group">
+            <a href="https://www.youtube.com/watch?v=yvOkjJIbMh4" class="btn btn-sub">คลิปเสริม: หลัง/รักแร้</a>
+        </div>
+        <label class="checkbox-label"><input type="checkbox"> วันนี้เดินครบ 1 ชม. แล้ว</label>
+    </div>
+
+    <div class="day-card rest">
+        <div class="day-title">วันพุธ <span>☁️</span></div>
+        <div class="day-desc">วันพัก: เดินเร็วอย่างเดียว 1 ชม. เพื่อรีดไขมัน</div>
+        <label class="checkbox-label"><input type="checkbox"> วันนี้เดินครบ 1 ชม. แล้ว</label>
+    </div>
+
+    <div class="day-card">
+        <div class="day-title">วันพฤหัสบดี <span>🔥</span></div>
+        <div class="day-desc">หน้าท้อง: ยืนทำง่ายๆ เพิ่มการเผาผลาญส่วนกลาง</div>
+        <div class="btn-group">
+            <a href="https://www.youtube.com/watch?v=KmVTVu3xCMA" class="btn btn-sub">คลิปเสริม: หน้าท้อง</a>
+        </div>
+        <label class="checkbox-label"><input type="checkbox"> วันนี้เดินครบ 1 ชม. แล้ว</label>
+    </div>
+
+    <div class="day-card">
+        <div class="day-title">วันศุกร์ <span>⭐</span></div>
+        <div class="day-desc">เน้นน่อง: สำคัญมาก! ยืดน่องก่อนและหลังเดิน</div>
+        <div class="btn-group">
+            <a href="http://www.youtube.com/watch?v=NI5VxCPkt24" class="btn btn-sub">คลิปเสริม: น่องเรียว</a>
+        </div>
+        <label class="checkbox-label"><input type="checkbox"> วันนี้เดินครบ 1 ชม. แล้ว</label>
+    </div>
+
+    <div class="day-card">
+        <div class="day-title">วันเสาร์ <span>✨</span></div>
+        <div class="day-desc">ปรับบุคลิกภาพ: ทำให้ตัวดูสูงเพรียวและแขนดูสมส่วน</div>
+        <div class="btn-group">
+            <a href="https://www.youtube.com/watch?v=67eFY3cRGs8" class="btn btn-sub">คลิปเสริม: หลังตรง</a>
+        </div>
+        <label class="checkbox-label"><input type="checkbox"> วันนี้เดินครบ 1 ชม. แล้ว</label>
+    </div>
+
+    <div class="day-card rest">
+        <div class="day-title">วันอาทิตย์ <span>💤</span></div>
+        <div class="day-desc">วันพักผ่อน: ให้กล้ามเนื้อได้ซ่อมแซมเต็มที่</div>
+    </div>
+</div>
+
+<div class="footer-note">
+    อย่าลืมเดินตัวตรง และยืดน่องหลังเดินเสร็จ 5 นาที <br>สู้ๆ ครับ!
+</div>
+
+</body>
+</html>
